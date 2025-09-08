@@ -220,26 +220,3 @@ DB_URL=jdbc:h2:mem:catalogodb
 DB_USERNAME=sa
 DB_PASSWORD=
 ```
-
-## 📈 Monitoreo y Logs
-
-Los logs están configurados para mostrar:
-- Consultas SQL (DEBUG)
-- Operaciones de dominio (DEBUG)
-- Requests HTTP (INFO)
-
-## 🤝 Contribuir
-
-1. Fork del proyecto
-2. Crear rama feature (`git checkout -b feature/AmazingFeature`)
-3. Commit cambios (`git commit -m 'Add some AmazingFeature'`)
-4. Push a la rama (`git push origin feature/AmazingFeature`)
-5. Crear Pull Request
-
-## 📄 Licencia
-
-Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE.md](LICENSE.md) para detalles.
-
----
-
-**Desarrollado para el contexto agrícola de Popayán, Cauca - Colombia** 🇨🇴
